@@ -1,0 +1,59 @@
+﻿# AI-Powered Cotton & Groundnut Market Linkage Platform — .gitignore
+
+# Secrets — NEVER commit
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyc
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+env/
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+.coverage
+htmlcov/
+*.log
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Node / React
+node_modules/
+frontend/dist/
+frontend/build/
+frontend/.env
+frontend/.env.*
+!frontend/.env.example
+*.tsbuildinfo
+.npm
+
+# Uploads
+backend/uploads/
+uploads/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*~
+
+# Docker overrides
+docker-compose.override.yml

@@ -1,0 +1,91 @@
+{
+  "nav": {
+    "dashboard": "ડેશબોર્ડ",
+    "market_prices": "બજાર ભાવ",
+    "price_forecast": "ભાવ આગાહી",
+    "find_buyers": "ખરીદદાર શોધો",
+    "my_listings": "મારી યાદી",
+    "storage_advisor": "સ્ટોરેજ સલાહ",
+    "quality_check": "ગુણવત્તા તપાસ",
+    "income_analytics": "આવક વિશ્લેષણ",
+    "ai_assistant": "AI સહાયક",
+    "notifications": "સૂચનાઓ",
+    "profile": "પ્રોફાઇલ",
+    "admin": "એડ્મિન"
+  },
+  "auth": {
+    "login": "લૉગ ઇન",
+    "register": "નોંધણી",
+    "logout": "લૉગ આઉટ",
+    "email": "ઈ-મેઇલ",
+    "password": "પાસવર્ડ",
+    "full_name": "પૂરું નામ",
+    "role": "ભૂમિકા",
+    "farmer": "ખેડૂત",
+    "buyer": "ખરીદદાર",
+    "district": "જિલ્લો",
+    "login_title": "આવકાર",
+    "register_title": "નવું ખાતું બનાવો",
+    "no_account": "ખાતું નથી?",
+    "have_account": "ખાતું છે?"
+  },
+  "dashboard": {
+    "welcome": "આવકાર",
+    "market_snapshot": "આજના બજાર ભાવ",
+    "cotton": "કપાસ",
+    "groundnut": "મગફળી",
+    "per_quintal": "/ક્વિન્ટલ",
+    "ai_insight": "AI સૂઝ",
+    "recommended_action": "ભલામણ",
+    "potential_buyers": "સંભવિત ખરીદદાર",
+    "your_income": "તમારી આવક",
+    "demo_notice": "⚠️ ડેમો મોડ — બજારનો ડેટા નિદર્શન હેતુ માટે સિમ્યુલેટ કરેલો છે."
+  },
+  "prices": {
+    "title": "બજાર ભાવ",
+    "mandi": "મંડી",
+    "min": "ન્યૂનતમ ભાવ",
+    "max": "મહત્તમ ભાવ",
+    "modal": "મોડલ ભાવ",
+    "trend": "વ્યવહાર",
+    "last_updated": "છેલ્લું અપડેટ",
+    "filter_crop": "પાક ફિલ્ટર",
+    "filter_district": "જિલ્લો ફિલ્ટર",
+    "demo_label": "ડેમો ડેટા"
+  },
+  "storage": {
+    "recommendation_sell": "હમણાં વેચો",
+    "recommendation_wait": "રાહ જુઓ",
+    "recommendation_store": "સ્ટોર કરો",
+    "confidence": "વિશ્વાસ",
+    "disclaimer": "AI ભલામણ સલાહ-સૂચન માત્ર છે. વેચાણ નિર્ણય ખેડૂત પ્રદ્ધ.",
+    "current_price": "વર્તમાન ભાવ",
+    "forecast_range": "ભાવ અંદાજ",
+    "storage_cost": "સ્ટોરેજ ખર્ચ"
+  },
+  "quality": {
+    "title": "પાક ગુણવત્તા તપાસ",
+    "upload": "પાકની છબી અપલોડ કરો",
+    "disclaimer": "⚠️ AI-સહાયિત દ્રશ્ય અંદાજ. વ્યાપારિક વ્યવ્હાર માટે સત્તાવાર ગ્રેડિંગ જરૂરી.",
+    "grade": "અંદાજિત ગ્રેડ",
+    "confidence": "વિશ્વાસ",
+    "observations": "નિરીક્ષણ"
+  },
+  "chatbot": {
+    "title": "AI સહાયક",
+    "placeholder": "ભાવ, ખરીદદાર, વેચાણ સલાહ...",
+    "send": "મોકલો",
+    "demo_info": "IBM Granite દ્વારા · ગુજરાતી & અંગ્રેજી"
+  },
+  "common": {
+    "loading": "લોડ થઈ રહ્યું છે...",
+    "error": "કઈ ભૂલ થઈ. ફરી પ્રયાસ કરો.",
+    "no_data": "ડેટા ઉપલબ્ધ નથી.",
+    "inr": "₹",
+    "quintal": "ક્વિન્ટલ",
+    "save": "સેવ",
+    "cancel": "રદ",
+    "submit": "સ્વીકારો",
+    "view_all": "બધું જુઓ"
+  }
+}

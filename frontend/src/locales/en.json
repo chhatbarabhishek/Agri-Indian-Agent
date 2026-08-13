@@ -1,0 +1,91 @@
+{
+  "nav": {
+    "dashboard": "Dashboard",
+    "market_prices": "Market Prices",
+    "price_forecast": "Price Forecast",
+    "find_buyers": "Find Buyers",
+    "my_listings": "My Listings",
+    "storage_advisor": "Storage Advisor",
+    "quality_check": "Quality Check",
+    "income_analytics": "Income Analytics",
+    "ai_assistant": "AI Assistant",
+    "notifications": "Notifications",
+    "profile": "Profile",
+    "admin": "Admin"
+  },
+  "auth": {
+    "login": "Login",
+    "register": "Register",
+    "logout": "Logout",
+    "email": "Email",
+    "password": "Password",
+    "full_name": "Full Name",
+    "role": "Role",
+    "farmer": "Farmer",
+    "buyer": "Buyer",
+    "district": "District",
+    "login_title": "Welcome back",
+    "register_title": "Create your account",
+    "no_account": "Don't have an account?",
+    "have_account": "Already have an account?"
+  },
+  "dashboard": {
+    "welcome": "Welcome",
+    "market_snapshot": "Today's Market Snapshot",
+    "cotton": "Cotton",
+    "groundnut": "Groundnut",
+    "per_quintal": "/quintal",
+    "ai_insight": "AI Insight",
+    "recommended_action": "Recommended Action",
+    "potential_buyers": "Potential Buyers",
+    "your_income": "Your Income",
+    "demo_notice": "⚠️ Demo Mode — Market data shown is simulated for demonstration purposes."
+  },
+  "prices": {
+    "title": "Market Prices",
+    "mandi": "Mandi",
+    "min": "Min Price",
+    "max": "Max Price",
+    "modal": "Modal Price",
+    "trend": "Trend",
+    "last_updated": "Last Updated",
+    "filter_crop": "Filter by Crop",
+    "filter_district": "Filter by District",
+    "demo_label": "DEMO DATA"
+  },
+  "storage": {
+    "recommendation_sell": "SELL NOW",
+    "recommendation_wait": "WAIT",
+    "recommendation_store": "STORE",
+    "confidence": "Confidence",
+    "disclaimer": "AI recommendation is advisory. Final selling decision remains with the farmer.",
+    "current_price": "Current Price",
+    "forecast_range": "Forecast Range",
+    "storage_cost": "Est. Storage Cost"
+  },
+  "quality": {
+    "title": "Crop Quality Check",
+    "upload": "Upload Crop Image",
+    "disclaimer": "⚠️ AI-assisted visual estimation only. Official grading/testing may be required for commercial transactions.",
+    "grade": "Estimated Grade",
+    "confidence": "Confidence",
+    "observations": "Observations"
+  },
+  "chatbot": {
+    "title": "AI Assistant",
+    "placeholder": "Ask about prices, buyers, selling advice...",
+    "send": "Send",
+    "demo_info": "Powered by IBM Granite · Supports English & Gujarati"
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "Something went wrong. Please try again.",
+    "no_data": "No data available.",
+    "inr": "₹",
+    "quintal": "quintal",
+    "save": "Save",
+    "cancel": "Cancel",
+    "submit": "Submit",
+    "view_all": "View All"
+  }
+}
